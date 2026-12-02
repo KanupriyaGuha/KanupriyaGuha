@@ -51,4 +51,82 @@ I’m a business-focused data analyst with 3+ years of experience turning operat
 
 **Data Platforms:** Databricks, PySpark, Delta Lake, ETL
 
-**Additional Technical Skills
+**Additional Technical Skills:** Machine Learning, NLP, LLMs, PyTorch, TensorFlow, Scikit-learn, Hugging Face, RAG
+
+---
+
+## Selected Projects
+
+### DataDropFriday · Music Trend Analytics Platform
+[GitHub Repository](https://github.com/KanupriyaGuha/DataDropFriday)
+
+A content platform delivering weekly music trend publications that track what's rising, peaking, and falling across streaming platforms. Each Friday, it presents data-driven visuals on top songs, artists, and genres, with cultural context behind the numbers.
+
+**Python · Streamlit · Pandas · NLP · Automated Reporting**
+
+### A/B Testing Framework
+[GitHub Repository](https://github.com/KanupriyaGuha/A-B-Testing-Framework) · [Live Demo](https://a-b-testing-framework.streamlit.app)
+
+Statistical experimentation platform supporting z-test, t-test, chi-square, and power analysis on 30K+ synthetic users. Includes an interactive Streamlit dashboard for significance testing.
+
+**Python · SciPy · Pandas · Plotly · Streamlit**
+
+### E-commerce Customer Analytics
+[GitHub Repository](https://github.com/KanupriyaGuha/E-Commerce-Customer-Analytics) · [Live Demo](https://e-commerce-customer-analytics.streamlit.app)
+
+RFM segmentation and cohort retention analysis on 2,000 customers and 11K transactions. Includes 11 behavioral segments, churn risk scoring, and revenue trend analysis.
+
+**Python · Pandas · RFM · Cohort Analysis · Plotly · Streamlit**
+
+### Databricks ETL Pipeline
+[GitHub Repository](https://github.com/KanupriyaGuha/Databricks-ETL-Pipeline) · [Live Demo](https://databricks-etl-pipeline.streamlit.app)
+
+PySpark ETL pipeline processing 1.18M+ records through Bronze, Silver, and Gold layers, with automated data quality validation and referential integrity checks.
+
+**PySpark · Delta Lake · Medallion Architecture · Data Validation · Streamlit**
+
+### Resume Analyzer — RAG Pipeline
+[GitHub Repository](https://github.com/KanupriyaGuha/resume-analyzer-rag) · [Live Demo](https://resume-analyzer-rag-hjgjzjpcx85tgs7a2pjudz.streamlit.app)
+
+RAG pipeline that chunks PDF resumes into 500-character embeddings stored in ChromaDB, retrieves semantically similar content per query, and generates grounded LLM answers.
+
+**Python · LangChain · ChromaDB · LLM · Streamlit**
+
+### NLP Sentiment Analyzer — BERT
+[GitHub Repository](https://github.com/KanupriyaGuha/nlp-sentiment-analyzer) · [Live Demo](https://huggingface.co/spaces/KanupriyaGuha/nlp-sentiment-analyzer)
+
+Fine-tuned BERT-base-uncased for 3-class sentiment classification, achieving 88.14% weighted F1. Deployed as a FastAPI REST API and Gradio interface.
+
+**Python · PyTorch · Hugging Face · BERT · FastAPI · Gradio**
+
+### ML Pipeline with MLflow & FastAPI
+[GitHub Repository](https://github.com/KanupriyaGuha/ml-pipeline-mlflow)
+
+ML system with MLflow experiment tracking across 3 models, a FastAPI inference endpoint, and automated drift detection that identified an 11.7% accuracy drop and triggered retraining.
+
+**Python · MLflow · Scikit-learn · FastAPI · Docker**
+
+---
+
+## Education
+
+**Master of Science in Data Science** · Rowan University, Glassboro, NJ  
+August 2025
+
+**Bachelor of Science in Computer Applications** · Mount Carmel College, Bengaluru, India  
+November 2022
+
+---
+
+## Publication
+
+**Kanupriya Guha, Sanjana MC, and Maria Suman A.** “Survey on Machine Learning Approaches to Study the Influence of Social Media on Academic Performance of Students.” *NavaJyoti International Journal of Multi-Disciplinary Research*, Vol. 7, Issue 1, August 2022.
+
+---
+
+## Contact
+
+📍 India  
+📧 [kanupriyaguha25@gmail.com](mailto:kanupriyaguha25@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/kanupriyaguha/)  
+🌐 [Portfolio](https://kanupriyaguha.lovable.app)
