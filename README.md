@@ -28,14 +28,14 @@ I’m a business-focused data analyst with 3+ years of experience turning operat
 - Implemented SEO and analytics-driven improvements to enhance platform visibility and usability.
 
 ### Business Operations Intern · Knowles Teacher Initiative
-**May 2024 – August 2024 · Morristown, NJ**
+**May 2024 – August 2024 · Morrestown, NJ**
 
 - Administered SAP financial system tracking $80K in fellowship funding and delivered SQL-based financial reporting, supporting data integrity, compliance, and audit readiness for a nonprofit serving 600+ Fellows across 42 states.
 - Automated Salesforce CRM workflows for 1,000+ stakeholder records through data entry automation and process optimization, improving team efficiency and data accuracy.
 - Designed Power BI and Tableau dashboards on SQL-cleaned datasets to monitor KPIs and program engagement metrics, enabling data-driven decisions for senior leadership.
 
 ### Data Analyst · KK Educational Services
-**June 2020 – July 2023 · Bengaluru, India**
+**June 2020 – July 2023 · Surat, India**
 
 - Built 8+ Power BI and Tableau dashboards on SQL-cleaned datasets, providing visibility into performance and attendance trends for 200+ student records across academic, enrollment, and compliance reporting.
 - Identified at-risk cohorts across 3 key indicators, contributing to a 15% increase in pass rates over 3 academic years.
